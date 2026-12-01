@@ -1,0 +1,6 @@
+title: "Online Assessment Prep: How to Pass Coding OAs (HackerRank, CodeSignal, Codility) in 2027"
+description: "How to prepare for coding online assessments (OA): HackerRank, CodeSignal and Codility formats, the most common problem patterns, time strategy, edge-case checklist, Python toolkit and 2-week and 6-week practice plans."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

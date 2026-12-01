@@ -1,0 +1,21 @@
+{
+  "description": "How to prepare for coding online assessments (OA): HackerRank, CodeSignal and Codility formats, the most common problem patterns, time strategy, edge-case checklist, Python toolkit and 2-week and 6-week practice plans.",
+  "topics": [
+    "online-assessment",
+    "coding-assessment",
+    "hackerrank",
+    "codesignal",
+    "codility",
+    "coding-interview",
+    "interview-preparation",
+    "leetcode",
+    "new-grad",
+    "internship",
+    "algorithms",
+    "python",
+    "fastapi",
+    "technical-interview",
+    "nextjs"
+  ],
+  "pages": true
+}
